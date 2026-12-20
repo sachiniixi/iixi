@@ -150,9 +150,9 @@ table{width:100%;border-collapse:collapse;background:#fff;display:block;overflow
 .ytbtn:hover{transform:translateY(-2px) scale(1.02)}
 @keyframes ytPulse{0%,100%{box-shadow:0 8px 22px rgba(255,0,51,.45)}50%{box-shadow:0 8px 34px rgba(255,0,51,.8)}}
 
-/* ---------- Scroll reveal (JS adds .reveal; no-JS stays visible) ---------- */
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
-.reveal.revealed{opacity:1;transform:none}
+/* ---------- Scroll reveal (JS adds html.js + .reveal; no-JS / JS-fail stays visible) ---------- */
+html.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+html.js .reveal.revealed{opacity:1;transform:none}
 
 /* ---------- Footer ---------- */
 footer{background:linear-gradient(180deg,var(--teal),#07282b);color:#cfe8e7;padding:48px 20px 34px;margin-top:20px}
@@ -196,7 +196,7 @@ footer .fine{max-width:1120px;margin:30px auto 0;padding-top:18px;border-top:1px
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
-  .reveal{opacity:1;transform:none}
+  html.js .reveal,.reveal{opacity:1;transform:none}
   .float-shape{display:none}
 }
 

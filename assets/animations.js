@@ -2,6 +2,7 @@
    Vanilla JS, no libraries. Respects prefers-reduced-motion. */
 (function () {
   "use strict";
+  document.documentElement.classList.add("js");
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* Sticky header shadow on scroll */
@@ -16,7 +17,7 @@
 
   /* Scroll-reveal for cards, product blocks, trust tiles, yt box */
   var revealEls = document.querySelectorAll(
-    ".card, .product, .trust .t, .ytbox, .section-head, .disclosure"
+    ".card, .product, .trust .t, .ytbox, .follow-strip, .section-head, .disclosure, .reveal"
   );
   if (!reduced && "IntersectionObserver" in window) {
     var io = new IntersectionObserver(
@@ -35,6 +36,13 @@
       el.style.transitionDelay = (i % 3) * 70 + "ms";
       io.observe(el);
     });
+    /* Safety net: never leave in-viewport content blank if observer misses */
+    setTimeout(function () {
+      revealEls.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        if (r.top < window.innerHeight && r.bottom > 0) el.classList.add("revealed");
+      });
+    }, 2500);
   } else {
     revealEls.forEach(function (el) { el.classList.add("revealed"); });
   }
