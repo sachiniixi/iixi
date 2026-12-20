@@ -22,10 +22,11 @@ p{margin:.7em 0}
 /* ---------- Sticky header (solid teal at all times, incl. before scroll) ---------- */
 header.site-header{position:sticky;top:0;z-index:50;background-color:#0b3b3f;background-image:none;color:#fff;padding:12px 20px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.14);transition:box-shadow .3s ease}
 header.site-header.scrolled{background-color:#0b3b3f;background-image:none;box-shadow:0 6px 24px rgba(0,0,0,.28)}
-.logo,header.site-header .logo{font-weight:900;font-size:1.45rem;letter-spacing:.5px;color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:9px}
+.logo,header.site-header .logo{font-weight:900;font-size:clamp(1.25rem,4.5vw,1.45rem);letter-spacing:.02em;word-spacing:normal;color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:10px;flex-wrap:nowrap;white-space:nowrap;line-height:1;min-width:0}
+.logo-text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-weight:900;font-stretch:expanded;color:#fff;white-space:nowrap;word-spacing:normal;letter-spacing:-.015em;text-transform:uppercase;text-shadow:0 2px 10px rgba(0,0,0,.35)}
 .logo .mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(145deg,var(--orange),var(--orange2));font-size:1rem;box-shadow:0 4px 12px rgba(245,158,11,.45)}
-.logo-img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 auto;display:block;border:2px solid rgba(255,255,255,.85);box-shadow:0 4px 14px rgba(0,0,0,.35);background:#fff}
-.logo span{color:var(--orange)}
+.logo-img{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:0 0 auto;display:block;border:2px solid rgba(255,255,255,.85);box-shadow:0 4px 14px rgba(0,0,0,.35);background:#fff}
+.logo-text span{background:linear-gradient(92deg,#fbbf24,#f59e0b 55%,#ea7a12);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;text-shadow:none}
 header.site-header nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
 header.site-header nav a{color:#e6f4f3;text-decoration:none;margin-left:14px;font-weight:600;font-size:.98rem;position:relative;padding:10px 2px;min-height:44px;display:inline-flex;align-items:center}
 header.site-header nav a:not(.ytnav)::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--orange);transition:width .25s ease}
@@ -176,10 +177,10 @@ footer .fine{max-width:1120px;margin:30px auto 0;padding-top:18px;border-top:1px
 }
 @media(max-width:640px){
   body{font-size:16px}
-  header.site-header{padding:10px 14px}
+  header.site-header{padding:10px 14px;gap:6px 12px}
   header.site-header nav a{margin-left:10px;font-size:.92rem}
-  .logo{font-size:1.2rem}
-  .logo-img{width:38px;height:38px}
+  .logo,header.site-header .logo{font-size:clamp(1.15rem,6vw,1.35rem);gap:8px}
+  .logo-img{width:42px;height:42px}
   .hero{padding:52px 16px 48px}
   .wrap{padding:22px 14px 48px}
   .product{padding:18px 16px}
@@ -190,7 +191,7 @@ footer .fine{max-width:1120px;margin:30px auto 0;padding-top:18px;border-top:1px
   .chip{flex:1 1 42%;padding:12px 10px}
   .cardimg{height:200px}
   .hero-stats{gap:12px 24px}
-  header.site-header nav{width:100%}
+  header.site-header nav{width:100%;gap:2px 4px}
   header.site-header nav a{margin-left:0;margin-right:14px}
 }
 
