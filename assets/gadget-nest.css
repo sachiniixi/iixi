@@ -199,3 +199,19 @@ footer .fine{max-width:1120px;margin:30px auto 0;padding-top:18px;border-top:1px
   .reveal{opacity:1;transform:none}
   .float-shape{display:none}
 }
+
+/* ---------- Socials ---------- */
+.socials{max-width:1120px;margin:34px auto 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.16)}
+.socials h4{color:#fff;margin:0 0 14px;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;text-align:center}
+.soc-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.soc{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:9px 16px;border-radius:999px;font-weight:800;font-size:.92rem;color:#fff!important;text-decoration:none;box-shadow:0 6px 16px rgba(0,0,0,.28);transition:transform .18s ease,box-shadow .18s ease}
+.soc:hover{transform:translateY(-2px) scale(1.03);color:#fff!important;box-shadow:0 10px 22px rgba(0,0,0,.35)}
+.soc-ic{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.22);font-size:.85rem;font-weight:900;flex:0 0 auto}
+.soc-yt{background:linear-gradient(135deg,#ff0033,#c4001f)}
+.soc-ig{background:linear-gradient(45deg,#f9ce34,#ee2a7b 55%,#6228d7)}
+.soc-fb{background:linear-gradient(135deg,#1877f2,#0d5bd6)}
+.follow-strip{text-align:center;margin:34px 0;padding:30px 22px;border-radius:20px;background:linear-gradient(135deg,#fff7ed,#ffe9d6);box-shadow:var(--shadow-lift)}
+.follow-strip h2{margin-top:0}
+.follow-strip p{color:#5b4a38;max-width:620px;margin:0 auto 18px}
+@media(max-width:640px){.soc{flex:1 1 100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.soc{transition:none}.soc:hover{transform:none}}
